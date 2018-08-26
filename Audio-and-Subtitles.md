@@ -104,7 +104,7 @@ The depth of the 3D subtitles.
 
 **General note**:  
 For the users using **UMS in headless mode**, all these parameters can be found and modified into their _UMS.conf_ file.  
-Users wishing to hide the subtitle information from the filenames while browsing, will need to add `hide_subs_info` into their _UMS.conf_ file.  
+Users wishing to hide the subtitle information from the filenames while browsing, will need to add `hide_subs_info=true` into their _UMS.conf_ file.  
 ***
   * Next: [Video settings][2]
   * Previous: [Transcoding settings][1]
