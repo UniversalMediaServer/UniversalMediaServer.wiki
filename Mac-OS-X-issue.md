@@ -1,7 +1,7 @@
 _Gatekeeper_, was first introduced in OS X Mountain Lion, it's a Mac security feature which prevents the user from launching potentially harmful applications.
 
 
-If you received an "**Universal Media Server.app is damaged and can't be opened**..." or "**Universal Media Server  can't be opened because it is from an unidentified developper**" message at running time, it's just mean that the application is not "authorized" by Apple, not identified as safe.
+If you received an "**Universal Media Server.app is damaged and can't be opened**..." or "**Universal Media Server  can't be opened because it is from an unidentified developper**" or "**Universal Media Server  can't be opened. You should move it to trash**" message at running time, it's just mean that the application is not "authorized" by Apple, not identified as safe.
 
 You can disable it for all the applications, or more safely only for some. Here are the steps to follow:
 
