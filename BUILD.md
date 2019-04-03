@@ -78,7 +78,7 @@ Note: the JRE is not enough.
 
 See http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-Be sure to remember the install location.
+Choose the version 8. Be sure to remember the install location.
 
 ### Linux
 
