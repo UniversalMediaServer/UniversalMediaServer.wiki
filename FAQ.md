@@ -108,7 +108,7 @@ UMS requires following ports for proper functioning.
 * 9001 (tcp) For UMS web access (configurable)
 * 5001 (tcp) For serving media files (configurable)
 
-These must be allowed in firewall settings. The process differs by operating system.
+These must be allowed in [firewall settings](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Firewall-Settings). The process differs by operating system.
 
 ### Video problems
 
