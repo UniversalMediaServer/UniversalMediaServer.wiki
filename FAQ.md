@@ -13,6 +13,7 @@ Click on the questions below to see the answer. You can then click on the name o
     1. [Which codecs or codec packs should I install for the best file-support?][12]
     2. [How can I launch UMS with a custom profile?][13]
     3. [The program will not start][14]
+    4. [My device can't find UMS][14]
   * #### [Video/subtitle problems][15]
 
     1. [How can I stop videos from stuttering?][16]
@@ -99,6 +100,15 @@ java -Dums.profile.path=/path/to/UMS.conf net.pms.PMS
 #### [The program will not start][22]
 
 This can often be fixed by uninstalling Java, restarting the computer, then installing it again.
+
+#### [My device can't find UMS][22]
+
+UMS requires following ports for proper functioning.
+* 1900 (tcp/udp) For UPnP communication
+* 9001 (tcp) For UMS web access (configurable)
+* 5001 (tcp) For serving media files (configurable)
+
+These must be allowed in firewall settings. The process differs by operating system.
 
 ### Video problems
 
