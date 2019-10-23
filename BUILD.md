@@ -6,34 +6,34 @@
 	- [1. Download and install the Java 8 JDK](#1-download-and-install-the-java-8-jdk)
 		- [Windows](#windows)
 		- [Linux](#linux)
-		- [Mac OS X](#mac-os-x)
+		- [macOS](#macos)
 	- [2. Download and install Git](#2-download-and-install-git)
 		- [Windows](#windows-1)
 		- [Linux](#linux-1)
-		- [Mac OS X](#mac-os-x-1)
+		- [macOS](#macos-1)
 	- [3. Download and extract Maven](#3-download-and-extract-maven)
 		- [Windows](#windows-2)
 		- [Linux](#linux-2)
-		- [Mac OS X](#mac-os-x-2)
+		- [Mac OS X](#macos-2)
 	- [4. Set environment variables](#4-set-environment-variables)
 		- [Windows](#windows-3)
 		- [Linux](#linux-3)
-		- [Mac OS X](#mac-os-x-3)
+		- [Mac OS X](#macos-3)
 	- [5. Download the UMS source code](#5-download-the-UMS-source-code)
 	- [6. Resolve and install external libraries](#6-resolve-and-install-external-libraries)
 	- [7. Update to the latest source (optional)](#7-update-to-the-latest-source-optional)
 	- [8. Compile the latest version of UMS](#8-compile-the-latest-version-of-UMS)
 	- [Automatic builds](#automatic-builds)
 		- [Windows](#windows-4)
-		- [Linux, Mac OS X &c.](#linux-mac-os-x-&c)
+		- [Linux, macOS &c.](#linux-macos-&c)
 - [Cross-compilation](#cross-compilation)
 	- [Building the Windows binaries](#building-the-windows-binaries)
 		- [On Linux](#on-linux)
-		- [On Mac OS X](#on-mac-os-x)
+		- [On macOS](#on-macos)
 	- [Building the Linux tarball](#building-the-linux-tarball)
 		- [On Windows](#on-windows)
-		- [On Mac OS X](#on-mac-os-x-1)
-	- [Building the Mac DMG file](#building-the-mac-dmg-file)
+		- [On macOS](#on-macos-1)
+	- [Building the macOS DMG file](#building-the-macos-dmg-file)
 - [Instructions for developers](#instructions-for-developers)
 
 # Build instructions
@@ -58,7 +58,9 @@ download the latest sources and build UMS:
 
     git clone git://github.com/universalmediaserver/universalmediaserver.git
     cd universalmediaserver
-    mvn package
+    mvn package -P PACKAGENAME
+
+Where `PACKAGENAME` is the name of the target operating system: `windows`, `macos` or `linux`.
 
 The result will be built in the "target" directory:
 
@@ -146,7 +148,7 @@ Create new variables or append the value if the variable already exists:
 
 Nothing to do.
 
-### Mac OS X
+### macOS
 
 Nothing to do.
 
@@ -170,13 +172,19 @@ UMS is now ready to be built.
 
 ## 8. Compile the latest version of UMS
 
-    mvn package
+    mvn package -P PACKAGENAME
+
+Where `PACKAGENAME` is the name of the target operating system: `windows`, `macos` or `linux`.
+
+You can also specify an optional flag if you want to skip downloading binaries, which can be useful to speed up build time, particularly on Windows and Linux:
+
+    mvn package -P PACKAGENAME -Doffline=true
 
 The resulting binaries will be built in the "target" directory:
 
 * Windows: `UMS-setup.exe`
 * Linux:   `UMS-linux-generic-x.xx.x.tar.gz`
-* Mac OS X: `UMS-setup-macosx-x.xx.x.tar.gz`
+* macOS: `ums-x.xx.x-SNAPSHOT-distribution/Universal Media Server.app`
 
 ## Automatic builds
 
@@ -188,7 +196,7 @@ These last two commands can easily be automated using a script e.g.:
     start /D universalmediaserver /wait /b git pull
     start /D universalmediaserver /wait /b mvn package
 
-### Linux, Mac OS X &c.
+### Linux, macOS &c.
 
     #!/bin/sh
     # build-UMS.sh
@@ -197,9 +205,6 @@ These last two commands can easily be automated using a script e.g.:
     mvn package
 
 # Cross-compilation
-
-By default, `mvn package` builds an installer or distibution file for the
-platform it is being compiled on e.g. `UMS-setup-full.exe` on Windows and a tarball on Linux.
 
 As an optional step, releases for other platforms can be built.
 
@@ -239,9 +244,9 @@ The Windows installer can now be built with one of the following commands:
 
     mvn package -P system-makensis,windows
 
-### On Mac OS X
+### On macOS
 
-    mvn package -P system-makensis,windows,-osx
+    mvn package -P system-makensis,windows,-macos
 
 ## Building the Linux tarball
 
@@ -249,16 +254,15 @@ The Windows installer can now be built with one of the following commands:
 
     mvn package -P linux,-windows
 
-### On Mac OS X
+### On macOS
 
-    mvn package -P linux,-osx
+    mvn package -P linux,-macos
 
-## Building the Mac OS X installer tarball
+## Building the macOS installer tarball
 
-The Mac OS X installer tarball can be built on any platform by specifying
-the "osx" profile explicity:
+The macOS installer tarball can be built on any platform by specifying the "macos" profile explicity:
 
-    mvn package -P osx
+    mvn package -P macos
 
 # Instructions for developers
 
