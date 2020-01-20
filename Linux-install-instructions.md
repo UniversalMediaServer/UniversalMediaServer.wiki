@@ -1,4 +1,4 @@
-Installers for Windows and Mac OS X and tarballs for Linux can be found
+Installers for Windows and macOS, and tarballs for Linux can be found
 [here][27].
 ***
 To install UMS from the tarball on Linux, open a terminal and enter the
@@ -7,24 +7,17 @@ following commands (replace <version> with the version you're installing):
 should work on most Unix distributions.
 
 ### 1. Install the dependencies (this only needs to be done once):  
-  1. UMS requires a **Java Virtual Machine** to run. Which version depends on which binary package was downloaded.  
-UMS for Java 7 would need version 7 or newer, UMS for Java 8 would need version 8 or newer.  
+  1. UMS includes an internal version of JRE 8. That is suitable for most Linux users. If you find that does not work on your machine, you can remove the *jre* folders from the UMS root directory and then it will use the version you have installed on your machine.
 The most common JVM's to use on Linux is [OpenJDK][15]. Which, if any, of the packages that's available depends on your distro, it's version and what sources are enabled.  
 - Install JVM on **Debian / [Ubuntu][26] / Mint** and derivates: Debian 8 need to use backports to install OpenJDK 8 at the time of writing. It's not possible to cover all the sources needed for the different versions in this document.  
-If the package isn't found, make sure to run `apt-get update` to make sure the sources are refreshed.  
-To install openjdk-7 run:  
-`sudo apt-get install openjdk-7-jre`  
+If the package isn't found, make sure to run `apt-get update` to make sure the sources are refreshed.
 To install openjdk-8 run:  
 `sudo apt-get install openjdk-8-jre`  
 - Install JVM on **Fedora, OpenSUSE, Mandriva, Red Hat / Centos** and derivates:  
-  The [EPEL][8] (Extra Packages for Enterprise Linux) repository might be needed on some platforms like RHEL or CentOS.  
-   To install openjdk-7 run:  
-`sudo yum install java-1.7.0-openjdk`  
+  The [EPEL][8] (Extra Packages for Enterprise Linux) repository might be needed on some platforms like RHEL or CentOS.
 To install openjdk-8 run:  
 `sudo yum install java-1.8.0-openjdk`  
-- Install JVM on **[Arch][25]**:  
-To install openjdk-7 run:  
-`sudo pacman -S jre7-openjdk`  
+- Install JVM on **[Arch][25]**:
 To install openjdk-8 run:  
 `sudo pacman -S jre8-openjdk`  
 
@@ -36,7 +29,7 @@ To install openjdk-8 run:
 - Install MediaInfo on **[Arch][24]** ([community][23] repository must be enabled):  
 `sudo pacman -S mediainfo`  
 
-  3. You can optionally install **DCRaw** (to decode raw images from digital cameras) **and VLC** (to use as a transcoding engine).  
+  3. Optional: You can install **DCRaw** (to decode raw images from digital cameras) **and VLC** (to use as a transcoding engine).  
 Just omit one if you don't want that.  
 - Install DCRaw and VLC on **Debian / Ubuntu / Mint** and derivates:  
 `sudo apt-get install dcraw vlc`  
@@ -47,7 +40,7 @@ Just omit one if you don't want that.
 - Install DCRaw and VLC on **[Arch][22]** ([extra][21] repository must be enabled):  
 `sudo pacman -S dcraw vlc`
 
-  4. UMS uses **tsMuxeR** as a transcoding engine. tsMuxeR is 32 bit only, so installation of some 32 bit libraries are necessary **on 64 bit platforms** if you want to use tsMuxeR as a transcoding engine.  
+  4. Optional: UMS can be configured to use **tsMuxeR** as a transcoding engine. tsMuxeR is 32 bit only, so installation of some 32 bit libraries are necessary **on 64 bit platforms** if you want to use tsMuxeR as a transcoding engine.  
 - Install tsMuxeR dependencies on 64 bit **Debian / Ubuntu / Mint** and derivates:  
 `sudo dpkg --add-architecture i386`  
 `sudo apt-get update`  
