@@ -1,5 +1,3 @@
-Wiki:
-
 ## Table of Contents
 
 - [Build instructions](#build-instructions)
