@@ -5,7 +5,6 @@
 #### **How to Compile UMS**
 * [Build Page][7]
 * [For Developers][8]
-* [Compile with Screenshots in Netbeans][5]
 
 #### [Comparison of Media Servers][1]
 
