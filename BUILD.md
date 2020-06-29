@@ -1,28 +1,21 @@
+Wiki:
+
 ## Table of Contents
 
 - [Build instructions](#build-instructions)
 - [Short instructions](#short-instructions)
 - [Full instructions](#full-instructions)
-	- [1. Download and install the Java 8 JDK](#1-download-and-install-the-java-8-jdk)
-		- [Windows](#windows)
-		- [Linux](#linux)
-		- [macOS](#macos)
+	- [1. Download and install the Java JDK](#1-download-and-install-the-java-jdk)
 	- [2. Download and install Git](#2-download-and-install-git)
-		- [Windows](#windows-1)
-		- [Linux](#linux-1)
-		- [macOS](#macos-1)
 	- [3. Download and extract Maven](#3-download-and-extract-maven)
-		- [Windows](#windows-2)
-		- [Linux](#linux-2)
-		- [Mac OS X](#macos-2)
 	- [4. Set environment variables](#4-set-environment-variables)
 		- [Windows](#windows-3)
 		- [Linux](#linux-3)
-		- [Mac OS X](#macos-3)
-	- [5. Download the UMS source code](#5-download-the-UMS-source-code)
+		- [macOS](#macos-3)
+	- [5. Download the UMS source code](#5-download-the-ums-source-code)
 	- [6. Resolve and install external libraries](#6-resolve-and-install-external-libraries)
 	- [7. Update to the latest source (optional)](#7-update-to-the-latest-source-optional)
-	- [8. Compile the latest version of UMS](#8-compile-the-latest-version-of-UMS)
+	- [8. Compile the latest version of UMS](#8-compile-the-latest-version-of-ums)
 	- [Automatic builds](#automatic-builds)
 		- [Windows](#windows-4)
 		- [Linux, macOS &c.](#linux-macos-&c)
@@ -33,7 +26,8 @@
 	- [Building the Linux tarball](#building-the-linux-tarball)
 		- [On Windows](#on-windows)
 		- [On macOS](#on-macos-1)
-	- [Building the macOS DMG file](#building-the-macos-dmg-file)
+	- [Building the macOS wizard installer](#building-the-macos-wizard-installer)
+- [Quick builds](#quick-builds)
 - [Instructions for developers](#instructions-for-developers)
 
 # Build instructions
@@ -43,7 +37,7 @@ The latest release of Universal Media Server can be downloaded from: http://www.
 This document describes how to build Universal Media Server from the source files.
 The following software packages are required:
 
-* The Java JDK (the JRE is not enough). Because of the issues with Java 8+ versions the JDK 8 is recommended
+* The Java JDK (the JRE is not enough)
 * Git
 * Maven
 * External libraries
@@ -60,7 +54,7 @@ download the latest sources and build UMS:
     cd universalmediaserver
     mvn package -P PACKAGENAME
 
-Where `PACKAGENAME` is the name of the target operating system: `windows`, `macos` or `linux`.
+Where `PACKAGENAME` is the name of the target operating system: `windows`, `macos` or `linux-*`, where `*` is the architecture; one of: `x86`, `x86_64`, `arm64`, `armel`, or `armhf`
 
 The result will be built in the "target" directory:
 
@@ -72,66 +66,17 @@ The result will be built in the "target" directory:
 
 First all required software has to be installed:
 
-## 1. Download and install the Java 8 JDK
+## 1. Download and install the Java JDK
 
-Note: the JRE is not enough, and versions higher than Java 8 are not recommended.
-
-### Windows
-
-See http://www.oracle.com/technetwork/java/javase/downloads/index.html
-
-Choose the version 8 because of the issues related to the higher Java versions. Be sure to remember the install location.
-
-### Linux
-
-    sudo apt-get install openjdk-8-jdk
-
-### Mac OS X
-
-Either download and install from Oracle at http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html, or install using brew cask (`brew tap caskroom/cask`):
-
-    brew cask install java8
+See https://adoptopenjdk.net/?variant=openjdk14&jvmVariant=hotspot
 
 ## 2. Download and install Git
 
-### Windows
-
-See https://git-for-windows.github.io/
-
-For the "Adjusting your PATH environment" section,
-select "Run Git from the Windows Command Prompt".
-
-For the "Configuring the line ending conversions" section,
-select "Checkout Windows-style, commit Unix-style line endings".
-
-### Linux
-
-    sudo apt-get install git-core git-gui git-doc
-
-### Mac OS X
-
-See http://git-scm.com/
-
-If you are using brew (http://mxcl.github.com/homebrew/) you just have
-to do:
-
-    brew install git
+See https://git-scm.com/
 
 ## 3. Download and extract Maven
 
-### Windows
-
-See https://maven.apache.org/download.html
-
-### Linux
-
-    sudo apt-get install maven3
-
-### Mac OS X
-
-Either download and install from https://maven.apache.org/download.html, or install using brew:
-
-     brew install maven
+See http://maven.apache.org/
 
 ## 4. Set environment variables
 
@@ -154,7 +99,7 @@ Nothing to do.
 
 ## 5. Download the UMS source code
 
-    git clone git://github.com/universalmediaserver/universalmediaserver.git
+    git clone https://github.com/UniversalMediaServer/UniversalMediaServer.git
     cd universalmediaserver
 
 ## 6. Resolve and install external libraries
@@ -174,7 +119,7 @@ UMS is now ready to be built.
 
     mvn package -P PACKAGENAME
 
-Where `PACKAGENAME` is the name of the target operating system: `windows`, `macos` or `linux`.
+Where `PACKAGENAME` is the name of the target operating system: `windows`, `macos` or `linux-*`, where `*` is the architecture; one of: `x86`, `x86_64`, `arm64`, `armel`, or `armhf`
 
 You can also specify an optional flag if you want to skip downloading binaries, which can be useful to speed up build time, particularly on Windows and Linux:
 
@@ -206,12 +151,11 @@ These last two commands can easily be automated using a script e.g.:
 
 # Cross-compilation
 
-As an optional step, releases for other platforms can be built.
+This section explains how it is possible to compile for one system while on another.
 
 ## Building the Windows binaries
 
-The Windows installers (`UMS-setup.exe`) and Windows executable
-(`UMS.exe`) can be built on non-Windows platforms.
+The Windows installers (`UMS-setup.exe`) and Windows executable (`UMS.exe`) can be built on non-Windows platforms.
 
 First of all, you'll need to have the `makensis` binary installed. On Debian/Ubuntu,
 this can be done with:
@@ -240,29 +184,54 @@ For the sake of brevity, the following examples assume it has already been set.
 
 The Windows installer can now be built with one of the following commands:
 
-### On Linux
+### On Linux and macOS
 
     mvn package -P system-makensis,windows
 
-### On macOS
+## Building a Linux tarball
 
-    mvn package -P system-makensis,windows,-macos
+### On Windows and macOS
 
-## Building the Linux tarball
+    mvn package -P linux-*
 
-### On Windows
+where `*` is one of: x86, x86_64, arm64, armel, or armhf
 
-    mvn package -P linux,-windows
+## Building the macOS disk image
 
-### On macOS
-
-    mvn package -P linux,-macos
-
-## Building the macOS installer tarball
-
-The macOS installer tarball can be built on any platform by specifying the "macos" profile explicity:
+### On Windows and Linux
 
     mvn package -P macos
+
+## Building the macOS wizard installer
+
+1) Build UMS
+2) Install http://s.sudre.free.fr/Software/Packages/about.html
+3) Set a variable storing the directory path of the build distribution file, e.g.
+```
+export UMS_DIST_FOLDER="/Users/dev/ums/target/ums-7.3.1-SNAPSHOT-distribution/Universal Media Server.app"
+export UMS_LOGO_FILE="/Users/dev/ums/src/main/external-resources/third-party/nsis/Contrib/Graphics/Wizard/win.png"
+```
+4) Replace desired path inside the  .pkgproj file
+```
+sed -i '' "s#UMS_DIST_FOLDER#$UMS_DIST_FOLDER#g" src/main/assembly/osx-installer.pkgproj
+sed -i '' "s#UMS_LOGO_FILE#$UMS_LOGO_FILE#g" src/main/assembly/osx-installer.pkgproj
+```
+5) Build .pkg installer. This will output to `/target/Universal Media Server.pkg`
+```
+/usr/local/bin/packagesbuild src/main/assembly/osx-installer.pkgproj
+```
+
+# Quick builds
+
+We have quick build scripts that are recommended during development for fast
+iteration. The scripts will compile the Java code, put it in the default install
+directory, and run the program, which will close any existing instance of UMS.
+
+It should work for 64-bit Windows and macOS. Can be extended for others easily if desired.
+
+    mvn verify -P quickrun-* -DskipTests
+
+Where `*` is `macos` or `windows`
 
 # Instructions for developers
 
