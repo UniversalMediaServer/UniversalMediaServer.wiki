@@ -1,5 +1,4 @@
-# **Welcome to the UMS Wiki !**
-_This page is a Living Document and should be treated as such - Please suggest all Modifications [HERE][6]_
+_This page is a living document and should be treated as such. Please suggest all modifications [HERE][6]_
 ***
 
 #### [Universal Media Server documentation][2]
@@ -27,7 +26,7 @@ _This page is a Living Document and should be treated as such - Please suggest a
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/List-of-Custom-Configurations-in-UMS
    [5]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/How-to-Build-UMS-(Advanced)#wiki-build-ums
    [6]: http://www.universalmediaserver.com/forum/viewtopic.php?f=10&t=8518&hilit=Linux+install#p27765
-   [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Build
+   [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/How-to-build-UMS
    [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Development
    [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Thanks
    [10]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/~TODO
