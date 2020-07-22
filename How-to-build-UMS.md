@@ -17,13 +17,14 @@
 	- [Automatic builds](#automatic-builds)
 		- [Windows](#windows-4)
 		- [Linux, macOS &c.](#linux-macos-&c)
-- [Cross-compilation](#cross-compilation)
+- [Packaging and cross-compilation](#packaging-and-cross-compilation)
 	- [Building the Windows binaries](#building-the-windows-binaries)
 		- [On Linux](#on-linux)
 		- [On macOS](#on-macos)
 	- [Building the Linux tarball](#building-the-linux-tarball)
 		- [On Windows](#on-windows)
 		- [On macOS](#on-macos-1)
+        - [Building the macOS disk image](#building-the-macos-disk-image)
 	- [Building the macOS wizard installer](#building-the-macos-wizard-installer)
 - [Quick builds](#quick-builds)
 - [Instructions for developers](#instructions-for-developers)
@@ -147,7 +148,7 @@ These last two commands can easily be automated using a script e.g.:
     git pull
     mvn package
 
-# Cross-compilation
+# Packaging and cross-compilation
 
 This section explains how it is possible to compile for one system while on another.
 
