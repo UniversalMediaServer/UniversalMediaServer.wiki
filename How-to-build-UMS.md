@@ -199,6 +199,7 @@ where `*` is one of: x86, x86_64, arm64, armel, or armhf
 ### On Windows and Linux
 
     mvn package -P macos
+    hdiutil create -volname "Universal Media Server" -srcfolder target/ums-*-distribution UMS.dmg
 
 ## Building the macOS wizard installer
 
