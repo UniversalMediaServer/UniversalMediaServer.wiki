@@ -150,7 +150,7 @@ These last two commands can easily be automated using a script e.g.:
 
 # Packaging and cross-compilation
 
-This section explains how it is possible to compile for one system while on another.
+This section explains how it is possible to compile and package for one system while on another.
 
 ## Building the Windows binaries
 
