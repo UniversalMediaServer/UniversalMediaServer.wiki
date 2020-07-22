@@ -24,7 +24,7 @@
 	- [Building the Linux tarball](#building-the-linux-tarball)
 		- [On Windows](#on-windows)
 		- [On macOS](#on-macos-1)
-        - [Building the macOS disk image](#building-the-macos-disk-image)
+	- [Building the macOS disk image](#building-the-macos-disk-image)
 	- [Building the macOS wizard installer](#building-the-macos-wizard-installer)
 - [Quick builds](#quick-builds)
 - [Instructions for developers](#instructions-for-developers)
