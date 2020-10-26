@@ -45,4 +45,4 @@ Here is a list of the most visible changes in this release
 
 ## Dependency updates
 - [ ] Bump jQuery from 1.12.0 to 3.5.1
-- [ ] Bump video.js from 7.2.3 to 7.8.4
+- [ ] Bump video.js from 7.2.3 to 7.10.1
