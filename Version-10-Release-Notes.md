@@ -15,7 +15,7 @@ The short video above shows some of the features added in this release - dynamic
 Here is a list of the most visible changes in this release
 
 ## DLNA browsing
-- [ ] When browsing a TV show in the Media Library, all seasons are visible on that page (in v9, you had to choose a season first). You can still choose a season to filter to a specific one.
+- [ ] When browsing a TV show in the Media Library, all videos across all seasons are visible (in v9, you had to go into a season folder first). You can still choose a season to filter to a specific one.
 - [ ] There are two new folders within the Movies and TV Shows folders - Filter by Progress and Filter by Information.
   - [ ] Filter by Progress contains the Watched and Unwatched folders which used to sit within the Videos folder in the Media Library
   - [ ] Filter by Information lets you filter the videos by a new rich metadata set (actors, genres, country, director, genre, IMDb rating, release date).
