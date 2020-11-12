@@ -1,6 +1,6 @@
 ## Instructions for developers
 
-The [build instructions](https://github.com/universalmediaserver/universalmediaserver/wiki/BUILD)
+The [build instructions](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/How-to-build-UMS)
 describe how to build the latest version of UMS from its
 sources. For most people this will be enough to keep up to date with the latest
 official developments. However, GitHub also makes it very simple for developers
