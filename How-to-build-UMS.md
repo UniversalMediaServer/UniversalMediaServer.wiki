@@ -40,6 +40,7 @@ The following software packages are required:
 * Git
 * Maven
 * External libraries
+* MediaInfo
 
 Read the [Full instructions](#full-instructions) section for a complete explanation of how to
 install all required software and how to build UMS for each operating system.
