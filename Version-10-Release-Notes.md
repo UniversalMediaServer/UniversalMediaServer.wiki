@@ -20,7 +20,7 @@ Here is a list of the most visible changes in this release
   - [ ] Filter by Progress contains the Watched and Unwatched folders which used to sit within the Videos folder in the Media Library
   - [ ] Filter by Information lets you filter the videos by a new rich metadata set (actors, genres, country, director, genre, IMDb rating, release date).
 - [ ] Alongside that is a similar folder `Filter by Information` which lets you filter the videos by API metadata (actors, genres, etc.)
-- [ ] A new folder `Recently Added` is in the Media Library
+- [ ] New folders `Recently Added`, `Recently Played`, `In Progress` and `Most Played` are in the Media Library
 
 ## Web interface
 - [ ] Added breadcrumbs at the top of each page
@@ -28,7 +28,7 @@ Here is a list of the most visible changes in this release
 - [ ] When browsing a TV show, a movie, or a TV episode, any API metadata is displayed along with a large cover image, including actors, awards, country, directors, genres, plot, ratings, start year, and total seasons.
 - [ ] On those pages above, the colors on the pages are based on the cover image
 - [ ] Clicking on an individual actor, country, director, genre, or start year, takes you to a list of other media that matches that metadata
-- [ ] The last few items in the `Recently Played` folder are displayed on the front page
+- [ ] The last few items in the `Recently Added`, `Recently Played`, `In Progress` and `Most Played` folders are displayed on the front page
 - [ ] The new folder `Recently Added` has a few items on the front page as well
 - [ ] Each TV show and movie has an IMDb icon and direct link if one is found
 - [ ] Folder and media covers are shown
@@ -42,6 +42,8 @@ Here is a list of the most visible changes in this release
 - [ ] Failed API lookups are debounced by 1 week to avoid network spam
 - [ ] Changed prettified season/episode number formatting from `Series - 101 - Episode` to `Series S01E01 - Episode`
 - [ ] Fixed some bugs with prettifying to support more files
+- [ ] Added support for audio playlist thumbnails (thanks, sf666!)
+- [ ] Playlist folders are correctly identified via UPnP (thanks, sf666!)
 
 ## Dependency updates
 - [ ] Bump jQuery from 1.12.0 to 3.5.1
