@@ -29,7 +29,6 @@ Here is a list of the most visible changes in this release
 - [ ] On those pages above, the colors on the pages are based on the cover image
 - [ ] Clicking on an individual actor, country, director, genre, or start year, takes you to a list of other media that matches that metadata
 - [ ] The last few items in the `Recently Added`, `Recently Played`, `In Progress` and `Most Played` folders are displayed on the front page
-- [ ] The new folder `Recently Added` has a few items on the front page as well
 - [ ] Each TV show and movie has an IMDb icon and direct link if one is found
 - [ ] Folder and media covers are shown
 - [ ] Fixed bugs with the `Back` button
