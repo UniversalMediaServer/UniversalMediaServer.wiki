@@ -2,6 +2,8 @@
 
 This page contains a list of the major changes in version 10 of Universal Media Server.
 
+Download it from ![our downloads page](https://www.universalmediaserver.com/download/)
+
 For more detailed but less pretty changes you can see [our regular changelog file](https://github.com/UniversalMediaServer/UniversalMediaServer/blob/master/CHANGELOG.txt).
 
 # Quick feature preview
