@@ -1,5 +1,7 @@
 #### [Universal Media Server documentation][2]
 
+#### [What's new in V10][13]
+
 #### [FAQ on Github][3]
 
 #### **How to Compile UMS**
@@ -26,3 +28,4 @@
    [10]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/~TODO
    [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
    [12]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/List-of-Custom-Configurations-in-UMS
+   [13]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Version-10-Release-Notes
