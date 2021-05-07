@@ -38,7 +38,7 @@ The following software packages are required:
 
 * The Java JDK (the JRE is not enough)
 * Git
-* Maven
+* Maven 3.6.3 (newer versions will not work)
 * External libraries
 * [MediaInfo](https://mediaarea.net/en/MediaInfo/Download)
 
@@ -74,7 +74,7 @@ See https://adoptopenjdk.net/?variant=openjdk14&jvmVariant=hotspot
 
 See https://git-scm.com/
 
-## 3. Download and extract Maven
+## 3. Download and extract Maven 3.6.3 (newer versions will not work)
 
 See http://maven.apache.org/
 
