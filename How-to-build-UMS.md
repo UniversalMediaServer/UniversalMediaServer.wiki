@@ -36,7 +36,7 @@ The latest release of Universal Media Server can be downloaded from: http://www.
 This document describes how to build Universal Media Server from the source files.
 The following software packages are required:
 
-* The Java JDK (the JRE is not enough)
+* The Java JDK 8 (the JRE is not enough)
 * Git
 * Maven 3.6.3 (newer versions will not work)
 * External libraries
@@ -66,9 +66,9 @@ The result will be built in the "target" directory:
 
 First all required software has to be installed:
 
-## 1. Download and install the Java JDK
+## 1. Download and install the Java JDK 8
 
-See https://adoptopenjdk.net/?variant=openjdk14&jvmVariant=hotspot
+See https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot
 
 ## 2. Download and install Git
 
