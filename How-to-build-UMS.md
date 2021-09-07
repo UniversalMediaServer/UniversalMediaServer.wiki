@@ -102,20 +102,11 @@ Nothing to do.
     git clone https://github.com/UniversalMediaServer/UniversalMediaServer.git
     cd universalmediaserver
 
-## 6. Resolve and install external libraries
-
-This is needed by the build process:
-
-    mvn external:install
-
-At this point all required software packages are present.
-UMS is now ready to be built.
-
-## 7. Update to the latest source (optional)
+## 6. Update to the latest source (optional)
 
     git pull
 
-## 8. Compile the latest version of UMS
+## 7. Compile the latest version of UMS
 
     mvn package -P PACKAGENAME
 
