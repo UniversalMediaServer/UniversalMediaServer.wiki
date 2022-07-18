@@ -36,9 +36,9 @@ The latest release of Universal Media Server can be downloaded from: http://www.
 This document describes how to build Universal Media Server from the source files.
 The following software packages are required:
 
-* The Java JDK 8 (the JRE is not enough)
+* The Java JDK 17 (the JRE is not enough)
 * Git
-* Maven 3.6.3 (newer versions will not work)
+* Maven
 * External libraries
 * [MediaInfo](https://mediaarea.net/en/MediaInfo/Download)
 
@@ -54,27 +54,27 @@ download the latest sources and build UMS:
     cd universalmediaserver
     mvn package -P PACKAGENAME
 
-Where `PACKAGENAME` is the name of the target operating system: `windows`, `macos` or `linux-*`, where `*` is the architecture; one of: `x86`, `x86_64`, `arm64`, `armel`, or `armhf`
+Where `PACKAGENAME` is the name of the target operating system: `windows`, `macos`, `macos-arm`, `macos-pre1015` or `linux-*`, where `*` is the architecture; one of: `x86`, `x86_64`, `arm64`, `armel`, or `armhf`
 
 The result will be built in the "target" directory:
 
 * Windows: `UMS-setup.exe`
 * Linux: `UMS-linux-generic-x.xx.x.tar.gz`
-* Mac OS X: `UMS-setup-macosx-x.xx.x.tar.gz`
+* macOS: `UMS-setup-macosx-x.xx.x.tar.gz`
 
 # Full instructions
 
 First all required software has to be installed:
 
-## 1. Download and install the Java JDK 8
+## 1. Download and install the Java JDK 17
 
-See https://adoptopenjdk.net/?variant=openjdk8&jvmVariant=hotspot
+See https://bell-sw.com/pages/downloads/#/java-17-lts
 
 ## 2. Download and install Git
 
 See https://git-scm.com/
 
-## 3. Download and extract Maven 3.6.3 (newer versions will not work)
+## 3. Download and extract Maven
 
 See http://maven.apache.org/
 
@@ -110,7 +110,7 @@ Nothing to do.
 
     mvn package -P PACKAGENAME
 
-Where `PACKAGENAME` is the name of the target operating system: `windows`, `macos` or `linux-*`, where `*` is the architecture; one of: `x86`, `x86_64`, `arm64`, `armel`, or `armhf`
+Where `PACKAGENAME` is the name of the target operating system: `windows`, `macos`, `macos-arm`, `macos-pre1015` or `linux-*`, where `*` is the architecture; one of: `x86`, `x86_64`, `arm64`, `armel`, or `armhf`
 
 You can also specify an optional flag if you want to skip downloading binaries, which can be useful to speed up build time, particularly on Windows and Linux:
 
