@@ -39,7 +39,6 @@ The following software packages are required:
 * The Java JDK 17 (the JRE is not enough)
 * Git
 * Maven
-* External libraries
 * [MediaInfo](https://mediaarea.net/en/MediaInfo/Download)
 
 Read the [Full instructions](#full-instructions) section for a complete explanation of how to
