@@ -31,11 +31,11 @@ To be able to use the command line arguments on Linux, follow this syntax:
 
 * * *
 
-* Next: [Plugins][2]
+* Next: [Pushing Media to a Renderer][2]
 * Previous: [ChromeCast][1]
 * Top: [Index][3]
 
    [1]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/ChromeCast
-   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Plugins
+   [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Pushing-Media-to-a-Renderer
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
    [4]: http://blog.teamtreehouse.com/introduction-to-the-mac-os-x-command-line
