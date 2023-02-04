@@ -1,25 +1,14 @@
-## Instructions for developers
+## Summary
 
-The [build instructions](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/How-to-build-UMS)
-describe how to build the latest version of UMS from its
-sources. For most people this will be enough to keep up to date with the latest
-official developments. However, GitHub also makes it very simple for developers
-to fork their own version of the official UMS sources to add their own tweaks
-or features. GitHub facilitates submitting these features as "Pull Requests" to
-the official UMS development team.
+The [build instructions](https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/How-to-build-UMS) describe how to build the latest version of UMS. This document explains how to make and run your own changes.
 
-This section describes how to set up your own fork and how to work with it from
-Eclipse (other IDEs should require similar configuration).
+## Forking the code to your machine
 
-* Create a GitHub account (https://github.com/).
+GitHub makes it very simple for developers to fork their own version of the official UMS sources to add their own tweaks or features. GitHub facilitates submitting these features as "Pull Requests" to the official UMS development team.
 
-* Set up your machine for GitHub development (http://help.github.com/).
+* [Set up your machine for GitHub development](https://support.github.com/)
 
-* Fix the Git line endings on your machine (http://help.github.com/line-endings/).
-
-* Go to the GitHub UMS repo (https://github.com/universalmediaserver/universalmediaserver)
-   and press the "Fork" button on the top right of the page to create your own
-   forked repository of the official sources.
+* Go to [the GitHub UMS repo](https://github.com/universalmediaserver/universalmediaserver) and press the `Fork` button on the top right.
 
 * Clone the new GitHub repo to your local machine. The clone URL can be seen
    on the main page of your repository. It should be something like this
@@ -27,11 +16,27 @@ Eclipse (other IDEs should require similar configuration).
 
         git clone git@github.com:YOURNAME/universalmediaserver.git YOURNAME
 
-You now have the new repository on your local machine. It is time to set up an
-integrated development environment to work with it. The steps below explain how
-to set up Eclipse for development with Maven and Git.
+You now have the new repository on your local machine.
 
-* Download and install the Eclipse IDE for Java Developers (http://www.eclipse.org/downloads/).
+## Development with IDEs
+
+### [VS Code](https://code.visualstudio.com/)
+
+This is our recommended editor because it is great at handling both Java and TypeScript/JavaScript, our two main languages.
+
+#### Java server
+
+When you have opened the code, you will probably see some recommendations for Extensions to install, like the `Extension Pack for Java`. Install it/them.
+When that is installed and configured, you can run the Java server by clicking up the top `Run -> Start Debugging`, and reload it with `Run -> Restart Debugging`. These commands should complete within 1 second, for a fast development workflow.
+
+#### Web browser interfaces
+
+If you want to make changes to our web browser interfaces, you will also need to run the React server, which will take care of compiling and serving the TypeScript code.
+Go into the `react-client` folder and run `yarn` to download the necessary dependencies. Then just run `yarn start` which should open the web player in the browser and automatically compile any code changes you make.
+
+For the web settings interface, you can open `react-client/package.json` and change the proxy port from `9002` to `9001`. Now `yarn start` should serve the web settings instead of web player.
+
+### [Eclipse](http://www.eclipse.org/downloads/)
 
 * Install the m2e Eclipse plugin (http://eclipse.org/m2e/)
 
@@ -88,33 +93,7 @@ When you are satisfied with your commits and want to publish them to your
 repository at GitHub, you can press the right mouse button on the project and
 select "Team > Push to Upstream".
 
+## Contributing your change back to us
+
 If you would like to contribute to the UMS project, you can send a "Pull
-Request" to the development team. See the help on GitHub for more details
-(http://help.github.com/send-pull-requests/).
-
-## Line endings
-
-If you plan to commit source code, be sure to configure git to deal properly with
-cross platform line endings.
-
-On Mac OS X and Linux:
-
-    git config --global core.autocrlf input
-
-On Windows:
-
-    git config --global core.autocrlf true
-
-For more information, see http://help.github.com/line-endings/
-
-See [BUILD](https://github.com/universalmediaserver/universalmediaserver/wiki/BUILD)
-for instructions on how to set up your local development environment.
-
-## Thanks and acknowledgements
-
-Thanks to the following developers and companies for providing tools used in UMS development:
-
-* [DocToc](https://github.com/thlorenz/doctoc) - a tool used to generate TOCs for some of our Markdown documents
-* ej-technologies for [JProfiler](http://www.ej-technologies.com/products/jprofiler/overview.html) - Java Profiler [Open Source License](http://www.ej-technologies.com/buy/jprofiler/openSource/enter)
-* JetBrains for [IntelliJ IDEA](https://www.jetbrains.com/idea/) - Java IDE [Open Source Project Development License](https://www.jetbrains.com/idea/opensource/license.html)
-* PS3 Media Server Community
+Request" to the development team. See [Creating a Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) for more details.
