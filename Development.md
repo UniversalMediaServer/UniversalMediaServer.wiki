@@ -22,7 +22,7 @@ You now have the new repository on your local machine.
 
 ### [VS Code](https://code.visualstudio.com/)
 
-This is our recommended editor because it is great at handling both Java and TypeScript/JavaScript, our two main languages.
+This is our recommended editor because it is great at handling both Java and TypeScript, our two main languages.
 
 #### Java server
 
@@ -32,9 +32,12 @@ When that is installed and configured, you can run the Java server by clicking u
 #### Web browser interfaces
 
 If you want to make changes to our web browser interfaces, you will also need to run the React server, which will take care of compiling and serving the TypeScript code.
-Go into the `react-client` folder and run `yarn` to download the necessary dependencies. Then just run `yarn start` which should open the web player in the browser and automatically compile any code changes you make.
 
-For the web settings interface, you can open `react-client/package.json` and change the proxy port from `9002` to `9001`. Now `yarn start` should serve the web settings instead of web player.
+In VS Code, you can go into the `Command Palette` and filter on `Debug: Select and Start Debugging` and select `Launch web interface`. It will automatically reload any changes you make to the React files.
+
+For a manual workflow, you can go into the `react-client` folder and run `yarn` to download the necessary dependencies. Then just run `yarn dev` which should open the web player in the browser and automatically compile any code changes you make.
+
+For the web settings interface, you can open `react-client/package.json` and change the proxy port from `9002` to `9001`. Now `yarn dev` should serve the web settings instead of web player.
 
 ### [Eclipse](http://www.eclipse.org/downloads/)
 
