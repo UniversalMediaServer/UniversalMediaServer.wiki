@@ -21,7 +21,7 @@
 	- [Building the Windows binaries](#building-the-windows-binaries)
 		- [On Linux](#on-linux)
 		- [On macOS](#on-macos)
-	- [Building the Linux tarball](#building-the-linux-tarball)
+	- [Building a Linux tarball](#building-a-linux-tarball)
 		- [On Windows and macOS](#on-windows-and-macos)
 	- [Building the macOS disk image](#building-the-macos-disk-image)
 	- [Building the macOS wizard installer](#building-the-macos-wizard-installer)
