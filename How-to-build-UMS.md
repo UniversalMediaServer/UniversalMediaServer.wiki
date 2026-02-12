@@ -48,7 +48,7 @@ install all required software and how to build UMS for each operating system.
 If all required software packages are installed, the following commands will
 download the latest sources and build UMS:
 
-    git clone git://github.com/universalmediaserver/universalmediaserver.git
+    git clone https://github.com/UniversalMediaServer/UniversalMediaServer.git
     cd universalmediaserver
     mvn package -P PACKAGENAME
 
