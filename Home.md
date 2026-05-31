@@ -4,8 +4,6 @@
 
 #### [Universal Media Server documentation][2]
 
-#### [What's new in V10][13]
-
 #### [FAQ on Github][3]
 
 #### [Comparison of Media Servers][1]
