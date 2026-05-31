@@ -8,10 +8,6 @@
 
 #### [FAQ on Github][3]
 
-#### **How to Compile UMS**
-* [Build Page][7]
-* [For Developers][8]
-
 #### [Comparison of Media Servers][1]
 
 #### [Supported Devices][4]
@@ -26,8 +22,6 @@
    [2]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Index
    [3]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/FAQ
    [4]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/List-of-Custom-Configurations-in-UMS
-   [7]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/How-to-build-UMS
-   [8]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Development
    [9]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/Thanks
    [10]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki/~TODO
    [11]: https://github.com/UniversalMediaServer/UniversalMediaServer/wiki
